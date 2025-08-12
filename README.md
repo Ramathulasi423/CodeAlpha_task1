@@ -13,3 +13,5 @@ TASK:-
 TASK NO: 2 HUMAN RESOURCE ANALYTICS
 
 DASH BOARD:
+
+![Image](https://github.com/user-attachments/assets/9a80f45f-0eb5-43eb-8729-6c309f311bdd)
